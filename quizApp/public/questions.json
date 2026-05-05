@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "questionText": "What is 2 + 2?",
+    "options": ["3", "4", "5", "6"],
+    "correctAnswer": "4"
+  },
+  {
+    "id": 2,
+    "questionText": "Which color is the sky on a clear day?",
+    "options": ["Green", "Blue", "Red", "Yellow"],
+    "correctAnswer": "Blue"
+  },
+  {
+    "id": 3,
+    "questionText": "How many days are there in a week?",
+    "options": ["5", "6", "7", "8"],
+    "correctAnswer": "7"
+  },
+  {
+    "id": 4,
+    "questionText": "Which animal says 'Meow'?",
+    "options": ["Dog", "Cat", "Cow", "Bird"],
+    "correctAnswer": "Cat"
+  },
+  {
+    "id": 5,
+    "questionText": "What is the capital of India?",
+    "options": ["Mumbai", "Delhi", "Kolkata", "Chennai"],
+    "correctAnswer": "Delhi"
+  },
+  {
+    "id": 6,
+    "questionText": "Which number comes after 5?",
+    "options": ["4", "5", "6", "7"],
+    "correctAnswer": "6"
+  },
+  {
+    "id": 7,
+    "questionText": "Which shape has 3 sides?",
+    "options": ["Square", "Circle", "Triangle", "Rectangle"],
+    "correctAnswer": "Triangle"
+  },
+  {
+    "id": 8,
+    "questionText": "What is the color of grass?",
+    "options": ["Blue", "Green", "Red", "Black"],
+    "correctAnswer": "Green"
+  },
+  {
+    "id": 9,
+    "questionText": "Which is the largest planet in our solar system?",
+    "options": ["Earth", "Mars", "Jupiter", "Venus"],
+    "correctAnswer": "Jupiter"
+  },
+  {
+    "id": 10,
+    "questionText": "How many legs does a dog have?",
+    "options": ["2", "3", "4", "5"],
+    "correctAnswer": "4"
+  }
+]
